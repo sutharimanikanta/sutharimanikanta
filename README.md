@@ -91,13 +91,7 @@ I'm an AI graduate interested in building practical software systems that combin
 
 **Tech:** Python, Streamlit, RAG.
 
----
-
-### 📊 GitHub Statistics
-
-<!-- Add GitHub statistics cards here -->
-
----
+-----
 
 ### 🎓 Education
 

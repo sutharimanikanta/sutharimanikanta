@@ -1,5 +1,6 @@
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:64748b,100:c5b9a5&height=150&section=header&text=Manikanta&fontSize=34&fontColor=ffffff&desc=AI%20%7C%20Mathematics%20%7C%20Engineering&descSize=13&descAlignY=70)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:71869A,100:C3CCD3&height=150&section=header&text=Building%20Intelligence&fontSize=32&fontColor=ffffff&desc=AI%20%7C%20Mathematics%20%7C%20Engineering&descSize=13&descAlignY=70)
+
 
 # Hey, I'm  👋
 

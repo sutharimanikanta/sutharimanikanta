@@ -1,5 +1,7 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=180&section=header&text=Suthari%20Manikanta&fontSize=36&fontColor=ffffff)
-# Hey, I'm Manikanta 👋
+
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:64748b,100:c5b9a5&height=150&section=header&text=Manikanta&fontSize=34&fontColor=ffffff&desc=AI%20%7C%20Mathematics%20%7C%20Engineering&descSize=13&descAlignY=70)
+
+# Hey, I'm  👋
 
 ### Software Engineer | AI/ML Engineer | Backend & Cloud-Native Technologies
 
